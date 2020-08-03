@@ -70,7 +70,7 @@
 **THEN**, build the model:
 ```
   6) ./testclm4506_US-Brw_I1850CLM45CN_ad_spinup.build
-(./testclm4506_US-Brw_I1850CLM45CN_ad_spinup.build --clean      #cleaning-up model building)
+(./testclm4506_US-Brw_I1850CLM45CN_ad_spinup.clean_build      #cleaning-up model building)
 ```
 
 * **STEP 4. Run the case**
@@ -80,7 +80,7 @@
 ```
 
 ***NOTES:*** 
-*(a) the build direcory (and 'cesm.exe') is:```$RUN_ROOT/testclm4506_US-Brw_I1850CLM45CN_ad_spinup/bld```
+*(a) the build direcory (and 'cesm.exe') is:```$RUN_ROOT/testclm4506_US-Brw_I1850CLM45CN_ad_spinup```
 
 *(b) the run direcory is:```$RUN_ROOT/testclm4506_US-Brw_I1850CLM45CN_ad_spinup/run```
       
